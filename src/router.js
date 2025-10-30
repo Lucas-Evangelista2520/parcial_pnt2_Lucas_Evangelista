@@ -2,7 +2,7 @@ import { createRouter, createWebHistory } from "vue-router"
 
 
 import Tabla from "./components/tabla.vue"
-import Conversor from "./Conversor/index.vue"
+import Conversor from "./components/Conversor/index.vue"
 
 
 
